@@ -1,0 +1,22 @@
+<sources>
+  <topic topicname="matching/A">
+    <options type="source">
+      <option name="transport_lbtrm_multicast_address" default-value="239.101.3.101"/>
+      <option name="transport_lbtrm_destination_port" default-value="14488"/>
+    </options>
+  </topic>
+  <topic topicname="matching/B">
+    <options type="source">
+      <option name="transport_lbtrm_multicast_address" default-value="239.101.3.102"/>
+      <option name="transport_lbtrm_destination_port" default-value="14488"/>
+    </options>
+  </topic>
+... (same pattern for matching/C - matching/Y)
+  <topic topicname="matching/Z">
+    <options type="source">
+      <option name="transport_lbtrm_multicast_address" default-value="239.101.3.126"/>
+      <option name="transport_lbtrm_destination_port" default-value="14488"/>
+    </options>
+  </topic>
+</sources>
+
